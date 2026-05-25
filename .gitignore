@@ -1,6 +1,9 @@
 # Claude Code
 .claude/
 
+# Serena
+.serena/
+
 # Reference implementations (not part of this project)
 Codeadbt-reference/
 
