@@ -1,0 +1,165 @@
+# generated: 2026-05-25
+# last_updated: 2026-05-26
+# project: adbt
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-05-25
+last_updated: 2026-05-26
+project: adbt
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  # Epic 1: Project Scaffold & Core TUI Shell
+  epic-1:
+    title: "Project Scaffold & Core TUI Shell"
+    status: in-progress
+    frs: FR-8, FR-9, FR-10
+
+  1-1-project-init:
+    title: "Initialize project from ratatui async template"
+    status: ready-for-dev
+
+  1-2-config-io:
+    title: "Config I/O module with TOML read/write and atomic writes"
+    status: backlog
+
+  1-3-event-architecture:
+    title: "Extend AppEvent enum and event handler for domain events"
+    status: backlog
+
+  1-4-state-machine:
+    title: "Two-state machine with device-book and companion modes"
+    status: backlog
+
+  1-5-split-layout:
+    title: "Persistent split layout with sidebar panels and main area"
+    status: backlog
+
+  1-6-keyboard-navigation:
+    title: "Keyboard navigation between and within panels"
+    status: backlog
+
+  1-7-keybindings-config:
+    title: "Configurable keybindings via config file"
+    status: backlog
+
+  1-8-platform-abstraction:
+    title: "Platform abstraction layer for signals, paths, and binary discovery"
+    status: backlog
+
+  1-9-graceful-shutdown:
+    title: "Graceful shutdown with panic hook and terminal restore"
+    status: backlog
+
+  epic-1-retrospective:
+    title: "Epic 1 Retrospective"
+    status: optional
+
+  # Epic 2: Device Book & Scrcpy Connection
+  epic-2:
+    title: "Device Book & Scrcpy Connection"
+    status: backlog
+    frs: FR-1, FR-2, FR-3, FR-4, FR-5, FR-6, FR-7, FR-21, FR-22
+
+  2-1-process-management:
+    title: "Process management layer for scrcpy lifecycle and adb commands"
+    status: backlog
+
+  2-2-scrcpy-adapter:
+    title: "Scrcpy adapter layer for CLI flag construction and version isolation"
+    status: backlog
+
+  2-3-display-device-book:
+    title: "Display device book in sidebar panel"
+    status: backlog
+
+  2-4-usb-device-detection:
+    title: "USB device auto-detection on startup"
+    status: backlog
+
+  2-5-connect-and-launch:
+    title: "Connect to device and launch scrcpy from device book"
+    status: backlog
+
+  2-6-save-new-device:
+    title: "Save new device to book after :connect"
+    status: backlog
+
+  2-7-edit-device-entry:
+    title: "Edit device book entry"
+    status: backlog
+
+  2-8-delete-device-entry:
+    title: "Delete device book entry with confirmation"
+    status: backlog
+
+  epic-2-retrospective:
+    title: "Epic 2 Retrospective"
+    status: optional
+
+  # Epic 3: Device Tools
+  epic-3:
+    title: "Device Tools"
+    status: backlog
+    frs: FR-15, FR-16, FR-17, FR-18, FR-19, FR-20
+
+  3-1-host-filesystem-browser:
+    title: "Browse host filesystem in main area"
+    status: backlog
+
+  3-2-device-filesystem-browser:
+    title: "Browse device filesystem via adb"
+    status: backlog
+
+  3-3-dual-panel-file-explorer:
+    title: "Dual-panel file explorer with Tab switching"
+    status: backlog
+
+  3-4-push-pull-files:
+    title: "Push and pull files with progress indicator"
+    status: backlog
+
+  3-5-install-apk:
+    title: "Install APK from host onto device"
+    status: backlog
+
+  3-6-command-mode:
+    title: "Command mode with : prompt for ad-hoc shell commands"
+    status: backlog
+
+  epic-3-retrospective:
+    title: "Epic 3 Retrospective"
+    status: optional

@@ -1,0 +1,22 @@
+# Claude Code
+.claude/
+
+# Reference implementations (not part of this project)
+Codeadbt-reference/
+
+# Rust build artifacts
+target/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
