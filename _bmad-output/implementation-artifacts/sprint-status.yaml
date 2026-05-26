@@ -50,7 +50,7 @@ development_status:
 
   1-1-project-init:
     title: "Initialize project from ratatui async template"
-    status: ready-for-dev
+    status: review
 
   1-2-config-io:
     title: "Config I/O module with TOML read/write and atomic writes"
